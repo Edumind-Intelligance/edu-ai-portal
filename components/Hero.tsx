@@ -1,10 +1,10 @@
-"use client";
+"use client"
 
 export default function Hero() {
   return (
     <section className="bg-gradient-to-br from-blue-900 to-blue-600 py-20 text-center text-white">
       <h1 className="text-4xl font-bold mb-4">
-        Welcome to Edumind Intelligence
+        Welcome to Edumind Intelligence Future of AI Learning  
         <span className="block text-blue-200 text-2xl mt-2">
           Smart Learning for Every South African Learner
         </span>
