@@ -1,23 +1,23 @@
-"use client"
-
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-br from-blue-900 to-blue-600 py-20 text-center text-white">
-      <h1 className="text-4xl font-bold mb-4">
-        Welcome to Edumind Intelligence Future of AI Learning  
-        <span className="block text-blue-200 text-2xl mt-2">
-          Smart Learning for Every South African Learner
-        </span>
+    <section className="min-h-[60vh] flex flex-col items-center justify-center text-center px-6">
+      <h1 className="text-5xl font-bold text-blue-600">
+        Welcome to the Edu-AI Portal
       </h1>
 
-      <p className="text-xl max-w-2xl mx-auto mb-8 text-blue-100">
-        AI-powered tutoring, multilingual explanations, WhatsApp learning,
-        and DBE-aligned tools built for South Africa’s primary & high schools.
+      <p className="mt-4 text-lg text-gray-600 max-w-2xl">
+        Your centralized platform for learning, assignments, AI-powered tools,
+        and student success.
       </p>
 
-      <button className="bg-white text-blue-800 font-semibold py-3 px-8 rounded-xl shadow-md hover:bg-blue-50 transition">
-        Get Started Free
-      </button>
+      {/* Dashboard Button */}
+      <a
+        href="/dashboard"
+        className="mt-6 inline-block bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700 transition"
+      >
+        Go to Dashboard
+      </a>
     </section>
   );
 }
+
